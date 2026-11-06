@@ -151,16 +151,13 @@ $chinese-normative-academic-writing
 
 ## 与其他 Skills 协同
 
-当对应 Skill 已安装并满足触发条件时，本 Skill 可以条件调用：
+本 Skill 已内置学术发布和反防御性写作原则。其他能力只在任务确实需要时协同：
 
-- anti-defensive-writing：研究日志式叙事、自我削弱和预先防御；
-- citation-verification：文献、页码、引文和作者主张核验；
-- paper-self-review：用户明确要求的投稿前全文审核；
-- writing-anti-ai：用户明确要求去除 AI 写作痕迹或改善自然度。
+- `academic-research-suite`：完整深度研究、系统综述、全流程审核和同行评审；
+- `nature-academic-search`：多源文献检索、DOI、引文与引用关系核验；
+- `writing-anti-ai`：用户明确要求的去 AI 痕迹、humanize 或终稿自然度审校。
 
-这些 Skills 不是硬依赖。缺失时，本 Skill 会按自身原则继续工作，不应中断任务。
-
-真实性、推理和来源边界始终优先。反防御性写作不能成为隐藏关键事实的理由。
+真实性、推理和来源边界始终优先。终稿风格清理不能改变核心论证、必要限定、术语、引文或作者立场。
 
 ## 设计边界
 
