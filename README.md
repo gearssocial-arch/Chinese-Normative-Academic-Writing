@@ -38,6 +38,7 @@
 - **后台控制约束作者，前台正文直接面向读者。**
 - **问题应从材料中出现，而不是从术语中出现。**
 - **例子用于让问题和推理可见，不用于装饰或代替证据。**
+- **直接引语和观点转述可以参与正文论证，来源与本文推论要清楚。**
 - **让概念帮助理解，而不是代替理解。**
 - **每一节、每一段和每份材料都要推动同一条论证链，段落层级要让论证层级可见。**
 - **一句只让读者抓住一个主要论证动作，重要内容按理解顺序出现。**
@@ -71,6 +72,7 @@ Chinese-Normative-Academic-Writing/
     ├── real-question-and-argument.md
     ├── concrete-language-and-story.md
     ├── evidence-and-academic-release.md
+    ├── collaborative-learning-and-citation.md
     └── revision-and-sufficiency.md
 ~~~
 
@@ -82,6 +84,7 @@ Chinese-Normative-Academic-Writing/
 | [real-question-and-argument.md](references/real-question-and-argument.md) | 研究问题、单一问题、问题—答案对应、规范推理与原创贡献 |
 | [concrete-language-and-story.md](references/concrete-language-and-story.md) | 读者故事、段落推进、具体语言、抽象阶梯、术语、例子与重复 |
 | [evidence-and-academic-release.md](references/evidence-and-academic-release.md) | 证据强度、材料职责、文献综述、学术发布、边界与非防御表达 |
+| [collaborative-learning-and-citation.md](references/collaborative-learning-and-citation.md) | 参与式学习、优秀研究范例、正文引文与观点转述 |
 | [revision-and-sufficiency.md](references/revision-and-sufficiency.md) | 先诊断后修改、最小完整修订、奥卡姆剃刀与学术充分性 |
 
 ## 安装
